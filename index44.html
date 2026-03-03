@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dasol Catholic School</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <!-- Navigation -->
+    <nav>
+  <h2> DASOL CATHOLIC SCHOOL INC. </h2>
+      <img src="logo\LOGO.jpg" alt ="logo" class= style="width: 9%; height: 9%">
+      <img src="logo\logo1.jpg" alt="Logo" class="logo"style="width: 50%; height: 10%;">
+      <img src="logo\LOGO2.jpg" alt ="logo" class= style="width: 5%; height: 5%">   
+    <div>
+      <ul>
+      <b><li><a href="#about">About</a></li></b>
+      <b><li><a href="#programs">Programs</a></li></b>
+      <b><li><a href="#admissions">Admissions</a></li></b>
+      <b><li><a href="#contact">Contact</a></li></b>
+      <b><li><a href="#events">Events</a></li></b>
+      <b><li><a href="#Faculty">Faculty</a></li></b>
+    </div>
+    </ul> 
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>WELCOME TO OUR SCHOOL</h1>
+    <img src="background\background1.jpg" alt="background"style="width: 25%; height: 15%;">
+    <img src="background\background2.jpg" alt="background"style="width: 50%; height: 30%;">
+    <img src="background\bacground6.jpg" alt="bacground"style="width: 22%; height: 8%;">
+    <img src="background\background8.jpg" alt="bacground"style="width: 20%; height: 20%;">
+    <img src="background\background3.jpg" alt="background"style="width: 30%; height: 25%;">
+    <img src="background\background7.jpg" alt="background" style="width: 18%; height: 9%;">
+    <p>Shaping young minds for a better tomorrow</p>
+    <button>Enroll Now</button>
+  </section>
+  <!-- About -->
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+      Dasol Catholic School Inc. provides quality education with experienced teachers,
+      modern classrooms, and a caring environment.
+    </p>
+  </section>
+
+  <!-- Programs -->
+  <section id="programs" class="section light">
+    <h2>Our Programs</h2>
+    <div class="cards">
+      <div class="card">Pre-Primary Education</div>
+      <div class="card">Primary School</div>
+      <div class="card">Secondary School</div>
+    </div>
+  </section>
+
+  <!-- Admissions -->
+  <section id="admissions" class="section">
+    <h2>Admissions Open</h2>
+    <p>Enroll your child today for a brighter future.</p>
+    <button onclick="showMessage()">apply now</button>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section light">
+    <h2>Contact Us</h2>
+    <p>📍 Artacho st. Poblacion Dasol, Pangasinan</p>
+    <p>📞 +09999882411</p>
+    <p>✉️ dasolcatholicschool@yahoo.com</p>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>©2026 Dasol Catholic School Inc. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+<!-- Admissions -->
+<section id="admissions" class="section">
+  <h2>Online Admission Form</h2>
+  <p>Please fill in the form below to apply for admission.</p>
+
+  <form id="admissionForm">
+
+    <input type="text" placeholder="Student Full Name" required>
+    
+    <input type="number" placeholder="Student Age" required>
+
+    <select required>
+      <option value="1">Select Class</option>
+      <option>Pre-Primary</option>
+      <option>Primary</option>
+      <option>Secondary</option>
+    </select>
+
+    <input type="text" placeholder="Parent/Guardian Name" required>
+
+    <input type="tel" placeholder="Contact Number" required>
+
+    <input type="email" placeholder="Email Address" required>
+
+    <textarea placeholder="Address" rows="4"></textarea>
+
+    <button type="submit">Submit Application</button>
+  </form>
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="section">
+  <h2>School Photo Gallery</h2>
+  <p>Glimpses of life at Dasol Catholic School Inc.</p>
+
+  <div class="gallery">
+    <img src="gallery\school5.jpg" alt="School Building">
+    <img src="gallery\street19.jpg" alt="streetdance">
+    <img src="gallery\school10.jpg" alt="Laboratory">
+    <img src="gallery\school9.jpg" alt="streetdance">
+    <img src="gallery\school12.jpg" alt="streetdance">
+    <img src="gallery\school13.jpg" alt="streetdance">
+    <img src="gallery\school14.jpg" alt="streetdance">
+    <img src="gallery\school15.jpg" alt="streetdance">
+    <img src="gallery\school16.jpg" alt="streetdance">
+    <img src="gallery\school18.jpg" alt="streetdance">
+    <img src="gallery\street1.jpg" alt="streetdance">
+    <img src="gallery\street3.jpg" alt="streetdance">
+    <img src="gallery\street2.jpg" alt="streetdance">
+    <img src="gallery\school11.jpg" alt="streetdance">
+    <img src="gallery/school7.jpg" alt="Students Activity">
+    <img src="gallery/school8.jpg" alt="Sports Day">
+    <img src="gallery\school6.jpg" alt="Classroom">
+
+  </div>
+</section>
+
+<!-- Video Gallery -->
+<section id="videos" class="section light">
+  <h2>School Video Gallery</h2>
+  <p>Watch our campus life, events, and achievements</p>
+
+  <div class="video-gallery">
+    <video controls>
+      <source src="video gallery\school tour5.mp4" type="video/mp4">
+       <p>let my people go.</p>
+      Your browser does not support the video tag.
+    </video>
+
+    <video controls>
+      <source src="video gallery\school tour4.mp4" type="video/mp4">
+       <p>let my people go.</p>
+    </video>
+
+    <video controls>
+      <source src="video gallery\school tour6.mp4" type="video/mp4">
+       <p>let my people go.</p>
+
+
+    </video>
+  </div>
+</section>
+
+<!-- Principal's Message -->
+<section id="principal-message" style="background:#f2f2f2; padding:50px 20px; text-align:center; font-family:Arial, sans-serif;">
+  <div style="max-width:800px; margin:0 auto;">
+    <h2 style="color:#2E86C1;">Message from the Principal</h2>
+    <p style="font-size:18px; color:#555; line-height:1.6; margin-top:20px;">
+      Welcome to our school! We are dedicated to nurturing young minds and helping students achieve their full potential. 
+      Our commitment to academic excellence, creativity, and holistic development ensures a supportive and inspiring environment 
+      for every child.
+    </p>
+    <div style="margin-top:30px; display:flex; align-items:center; justify-content:center; gap:15px;">
+      <img src="gallery/principal.jpg" alt="Principal" style="width:100px; height:100px; border-radius:50%; object-fit:cover; border:2px solid #2E86C1;">
+      <div style="text-align:left;">
+        <strong style="font-size:18px; color:#2E86C1;">MA. NANCY P. BACAN, SFIC</strong><br>
+        <span style="color:#777;">School Principal</span>
+      </div>
+</section>
+
+<!-- Testimonials -->
+<section id="testimonials" class="section">
+  <h2>What Parents Say</h2>
+  <p>Our community shares their experience</p>
+
+  <div class="testimonials">
+    <div class="testimonial">
+      <p>
+        “Dasol Catholic School Inc. has helped my child grow academically and
+        confidently. The teachers are very supportive.”
+      </p>
+      <h4>— Mrs. </h4>
+      <span>Parent</span>
+    </div>
+
+    <div class="testimonial">
+      <p>
+        “Excellent facilities and caring environment. I am very happy with
+        the overall development of my child.”
+      </p>
+      <h4>— Mr. </h4>
+      <span>Parent</span>
+    </div>
+
+    <div class="testimonial">
+      <p>
+        “The school focuses on both studies and activities. My son loves
+        coming to school every day.”
+      </p>
+      <h4>— Mrs. </h4>
+      <span>Parent</span>
+
+    </div>
+</section>
+<!-- Student Testimonials -->
+<section id="student-testimonials" class="section light">
+  <h2>What Our Students Say</h2>
+  <p>Hear directly from our students</p>
+
+  <div class="student-testimonials">
+    <div class="student-card">
+      <img src="student gallery\student1.jpg" alt="Student Photo">
+      <p>
+        “My teachers always help me understand concepts clearly. I love the
+        activities and competitions at our school.”
+      </p>
+      <h4>Gian Mark Andrei Colorado</h4>
+      <span>Grade 12</span>
+    </div>
+
+    <div class="student-card">
+      <img src="student gallery\student2.jpg" alt="Student Photo">
+      <p>
+        “The school environment is very friendly and motivating. I feel
+        confident speaking in class.”
+      </p>
+      <h4>Jahra Mae  M. Banag</h4>
+      <span>Grade 10</span>
+    </div>
+
+    <div class="student-card">
+      <img src="student gallery\student3.jpg" alt="Student Photo">
+      <p>
+        “Our school encourages sports and academics equally. I am proud to be
+        a student here.”
+      </p>
+      <h4>Allan Rose B. Alanis</h4>
+      <span>Grade 6</span>
+    </div>
+</body>
+</html>
